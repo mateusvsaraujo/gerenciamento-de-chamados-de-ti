@@ -69,15 +69,23 @@ Após analisar o fluxo de código de busca de um chamado, pude entender melhor c
 **Objetivo:**
 Utilizei o debugger com o objetivo de observar uma alteração de status durante o fluxo do código
 
-**Variáveis observadas**
+**Variáveis observadas:**
+
 1- `opcao "4":` Armazena a opção selecionada no menu
+
 2- `id_chamados = 1:` Armazena o ID informado pelo usuário
+
 3- ``chamados:` Lista de listas
+
 4- `chamado Registro de ID 1:` Representa o chamado analisado no for
+
 5- `encontrado False > True:` Indica se o chamado foi localizado 
+
 6- `status_anterior "aberto":` Preserva o status original
-7- `novo_status:` "em atendimento"
-8- `status_permitidos:` ["aberto", "em andamento", "concluido"]
+
+7- `novo_status: em atendimento:` Armazena o novo status informado
+
+8- `status_permitidos: ["aberto", "em andamento", "concluido"]:` Define os status aceitos pelo programa
 
 **Conclusão**
 Durante a depuração do código, pude analisar o comportamento do programa quanto a alteração de status, desde a conversão de ID para número inteiro até a alteração da variavel novo_status para novo_status.strip().lower() que permitiu converter a entrada do novo status de letras maiusculas para letras minusculas com o lower, e a retirada de espaços tanto do inicio quanto do final do novo status com strip
@@ -90,7 +98,8 @@ Durante a depuração do código, pude analisar o comportamento do programa quan
 **Objetivo** 
 Utilizei o debugger com o objetivo de analisar o comportamento de entradas inválidas no código.
 
-**Variáveis observadas**
+**Variáveis observadas:**
+
 1- `opcao = "4":` Armazena a opção selecionada no menu
 
 2- `id_chamados 1:` preservou o valor anterior pois a conversão de "abc" falhou 
@@ -102,4 +111,5 @@ Após finalizar a depuração de  entradas inválidas pude observar o comportame
 
 **Evidência**
 ![depuração entrada inválida](evidencias-debugger/debugger-4-entrada-invalida.png)
+
 
