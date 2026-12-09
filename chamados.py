@@ -28,6 +28,9 @@ while True:
         categoria = input("Qual é a categoria do chamado?: ")
         prioridade = input("Qual é a prioridade do chamado?: ").strip().lower()
 
+        if prioridade == "média":
+            prioridade = "media"
+
         if not nome_solicitante.strip():
             
             print("O nome do solicitante não pode estar vazio")
@@ -74,7 +77,11 @@ while True:
 
     if opcao == "3":
         buscar_chamados = input("Digite o termo que deseja buscar: ")
-        buscar_chamados = buscar_chamados.lower()
+        buscar_chamados = buscar_chamados.lower().strip()
+
+        if not buscar_chamados:
+            print("O termo de busca não pode estar vazio")
+            continue
 
         encontrado = False        
 
@@ -108,8 +115,12 @@ while True:
                     encontrado = True
                     status_anterior = chamado[5]
 
-                    novo_status = input("Digite o novo status do chamado")
+                    novo_status = input("Digite o novo status do chamado: ")
                     novo_status = novo_status.strip().lower()
+
+                    if novo_status == "concluído":
+                        novo_status = "concluido"
+
                     status_permitidos = ["aberto", "em atendimento", "concluido"]
 
                     if novo_status not in status_permitidos:
