@@ -1,5 +1,5 @@
-chamados = []   #Lista vazia que armazenará os chamados
-identificador_chamados = 1  # Inicializa o contador para que o primeiro chamado receba o id 1
+chamados = []   
+identificador_chamados = 1  
 
 while True:
     print("""
@@ -12,7 +12,7 @@ while True:
 0- Sair
 """)
 
-    opcao = input("Escolha uma opção: ")# A variavel (opcao) armazenará a resposta do úsuario
+    opcao = input("Escolha uma opção: ") 
     opcoes_validas = ["1", "2", "3", "4", "5", "6", "0"]
     if opcao not in opcoes_validas:
         print("Entrada inválida. Tente novamente")
@@ -171,10 +171,15 @@ while True:
         print(f"Total de chamados: {total_chamados}")
 
         chamados_abertos = 0
+
         chamados_em_atendimento = 0
+
         chamados_concluidos = 0
+
         prioridade_alta = 0
+
         for chamado in chamados:
+            
             if chamado[5] == "aberto":
                 chamados_abertos += 1
 
